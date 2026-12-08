@@ -1,0 +1,22 @@
+{
+  "name": "SwitchRoo",
+  "version": "0.1.0-rc1",
+  "home_assistant_domain": "esphome",
+  "new_install_prompt_erase": true,
+  "builds": [
+    {
+      "chipFamily": "ESP32-C6",
+      "ota": {
+        "path": "switchroo-sr-v0-6-0-0.1.0-rc1.ota.bin",
+        "md5": "b8c74f3d7494433d9ff244d3b7dba121",
+        "summary": "Release candidate 1 of the v0.6.0 review firmware"
+      },
+      "parts": [
+        {
+          "path": "switchroo-sr-v0-6-0-0.1.0-rc1.factory.bin",
+          "offset": 0
+        }
+      ]
+    }
+  ]
+}
