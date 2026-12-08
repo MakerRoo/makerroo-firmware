@@ -1,19 +1,19 @@
 {
   "name": "SwitchRoo",
-  "version": "0.1.0-rc1",
+  "version": "0.1.0-rc2",
   "home_assistant_domain": "esphome",
   "new_install_prompt_erase": true,
   "builds": [
     {
       "chipFamily": "ESP32-C6",
       "ota": {
-        "path": "switchroo-sr-v0-6-0-0.1.0-rc1.ota.bin",
-        "md5": "b8c74f3d7494433d9ff244d3b7dba121",
-        "summary": "Release candidate 1 of the v0.6.0 review firmware"
+        "path": "switchroo-sr-v0-6-0-0.1.0-rc2.ota.bin",
+        "md5": "4029c4d5bb3eb2e120a042ac69fefa8b",
+        "summary": "Release candidate 2 of the v0.6.0 review firmware: Night Mode and Approach Glow backlights, Presence Drives Relay, alert tunes and haptics, Button Sounds on by default"
       },
       "parts": [
         {
-          "path": "switchroo-sr-v0-6-0-0.1.0-rc1.factory.bin",
+          "path": "switchroo-sr-v0-6-0-0.1.0-rc2.factory.bin",
           "offset": 0
         }
       ]
