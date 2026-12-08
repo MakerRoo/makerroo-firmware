@@ -1,19 +1,20 @@
 {
   "name": "SwitchRoo",
-  "version": "0.1.0-rc2",
+  "version": "0.1.0-rc3",
   "home_assistant_domain": "esphome",
   "new_install_prompt_erase": true,
   "builds": [
     {
       "chipFamily": "ESP32-C6",
       "ota": {
-        "path": "switchroo-sr-v0-6-0-mw-0.1.0-rc2.ota.bin",
-        "md5": "735d6714ba58f07166e33114db711590",
-        "summary": "Release candidate 2 of the v0.6.0 review firmware: Night Mode and Approach Glow backlights, Presence Drives Relay, alert tunes and haptics, Button Sounds on by default"
+        "path": "switchroo-sr-v0-6-0-mw-0.1.0-rc3.ota.bin",
+        "md5": "c36be1ea7a9fe42cdd1b68ac96cc120b",
+        "summary": "Release candidate 3: Take control in the ESPHome Device Builder, a MakerRoo header on the web page, source at github.com/MakerRoo/switchroo-firmware",
+        "release_url": "https://github.com/MakerRoo/switchroo-firmware/blob/v0.1.0-rc3/CHANGELOG.md"
       },
       "parts": [
         {
-          "path": "switchroo-sr-v0-6-0-mw-0.1.0-rc2.factory.bin",
+          "path": "switchroo-sr-v0-6-0-mw-0.1.0-rc3.factory.bin",
           "offset": 0
         }
       ]
