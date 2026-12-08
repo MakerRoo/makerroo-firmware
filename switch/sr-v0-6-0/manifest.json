@@ -1,20 +1,20 @@
 {
   "name": "SwitchRoo",
-  "version": "0.1.0-rc3",
+  "version": "0.1.0",
   "home_assistant_domain": "esphome",
   "new_install_prompt_erase": true,
   "builds": [
     {
       "chipFamily": "ESP32-C6",
       "ota": {
-        "path": "switchroo-sr-v0-6-0-0.1.0-rc3.ota.bin",
-        "md5": "928c98b0306763d24979f1d1776ab6e0",
-        "summary": "Release candidate 3: Take control in the ESPHome Device Builder, a MakerRoo header on the web page, source at github.com/MakerRoo/switchroo-firmware",
-        "release_url": "https://github.com/MakerRoo/switchroo-firmware/blob/v0.1.0-rc3/CHANGELOG.md"
+        "path": "switchroo-sr-v0-6-0-0.1.0.ota.bin",
+        "md5": "e7ef4ba0d3492dd219d12a9109446ee7",
+        "summary": "SwitchRoo firmware 0.1.0, the first release: the web page header links to the source code and firmware files",
+        "release_url": "https://github.com/MakerRoo/switchroo-firmware/blob/v0.1.0/CHANGELOG.md"
       },
       "parts": [
         {
-          "path": "switchroo-sr-v0-6-0-0.1.0-rc3.factory.bin",
+          "path": "switchroo-sr-v0-6-0-0.1.0.factory.bin",
           "offset": 0
         }
       ]
