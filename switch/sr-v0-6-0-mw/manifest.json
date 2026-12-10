@@ -1,20 +1,20 @@
 {
   "name": "SwitchRoo",
-  "version": "0.1.1",
+  "version": "0.1.2",
   "home_assistant_domain": "esphome",
   "new_install_prompt_erase": true,
   "builds": [
     {
       "chipFamily": "ESP32-C6",
       "ota": {
-        "path": "switchroo-sr-v0-6-0-mw-0.1.1.ota.bin",
-        "md5": "f03addc35aa827c528f070a74de8c5c8",
-        "summary": "SwitchRoo firmware 0.1.1: Identify in an Improv app now sounds the buzzer as well as flashing the LED",
-        "release_url": "https://github.com/MakerRoo/switchroo-firmware/blob/v0.1.1/CHANGELOG.md"
+        "path": "switchroo-sr-v0-6-0-mw-0.1.2.ota.bin",
+        "md5": "47d18b0b074d2e0bd6ecd632cc0acf6f",
+        "summary": "SwitchRoo firmware 0.1.2: three slots for your own alert tunes, and twelve new tunes",
+        "release_url": "https://github.com/MakerRoo/switchroo-firmware/blob/v0.1.2/CHANGELOG.md"
       },
       "parts": [
         {
-          "path": "switchroo-sr-v0-6-0-mw-0.1.1.factory.bin",
+          "path": "switchroo-sr-v0-6-0-mw-0.1.2.factory.bin",
           "offset": 0
         }
       ]
